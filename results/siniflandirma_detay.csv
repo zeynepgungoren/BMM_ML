@@ -1,0 +1,5 @@
+Model,test accuracy,test precision,test recall,test F1,eğitim accuracy,eğitim precision,eğitim recall,eğitim F1
+Baseline (en sık sınıf),0.481,0.16,0.333,0.216,0.481,0.16,0.333,0.216
+Lojistik Regresyon,0.764,0.771,0.724,0.736,0.774,0.79,0.73,0.748
+Random Forest,0.803,0.806,0.773,0.786,0.955,0.964,0.948,0.955
+YSA (MLP),0.788,0.793,0.761,0.772,0.82,0.831,0.791,0.806

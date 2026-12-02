@@ -1,0 +1,5 @@
+Model,CV F1,Eğitim F1,Test F1,Eğitim–Test farkı
+Baseline (en sık sınıf),0.216,0.216,0.216,0.0
+Lojistik Regresyon,0.738,0.748,0.736,0.012
+Random Forest,0.777,0.955,0.786,0.169
+YSA (MLP),0.756,0.806,0.772,0.034

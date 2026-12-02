@@ -21,15 +21,15 @@ Bu repoda, tek bir veri kümesi üzerinde üç ayrı makine öğrenmesi görevin
 ## Nasıl çalıştırılır?
 
 ### Google Colab (önerilen)
-1. `BMM4111_ML_Odev.ipynb` dosyasını Colab'da aç: *File → Open notebook → GitHub* sekmesine repo adresini yapıştır.
+1. `BMM4111_ML_Odev.ipynb` dosyasını Colab'da aç: *File → Open notebook → GitHub* sekmesine `zeynepgungoren/BMM_ML` adresini yapıştır.
 2. Menüden *Runtime → Run all* seç.
 
 Veri, notebook'taki `GITHUB_RAW_URL` adresinden otomatik olarak okunur. Bu adres boşsa notebook dosya yükleme penceresi açar.
 
 ### Yerel bilgisayar
 ```bash
-git clone https://github.com/KULLANICI/REPO.git
-cd REPO
+git clone https://github.com/zeynepgungoren/BMM_ML.git
+cd BMM_ML
 pip install -r requirements.txt
 jupyter notebook BMM4111_ML_Odev.ipynb
 ```
@@ -40,6 +40,8 @@ Ardından *Kernel → Restart & Run All* seç.
 - Ön işleme adımları scikit-learn `Pipeline` içinde tanımlı. Bu sayede ölçekleme ve doldurma parametreleri yalnızca eğitim verisinden öğreniliyor.
 - Kütüphane sürümleri notebook'un ilk hücresinde yazdırılıyor.
 
+Notebook'un baştan sona çalışması Colab'da birkaç dakika sürer.
+
 ## Repo yapısı
 ```
 ├── BMM4111_ML_Odev.ipynb   # tüm aşamalar (0–7)
@@ -47,9 +49,28 @@ Ardından *Kernel → Restart & Run All* seç.
 │   ├── apartments_for_rent_classified_10K.csv
 │   └── KAYNAK.md           # veri kaynağı ve lisans
 ├── figures/                # notebook çalışınca üretilen grafikler
+├── results/                # notebook çalışınca üretilen sonuç tabloları (CSV)
 ├── requirements.txt
 └── README.md
 ```
 
-## Sonuçlar
-_(Aşamalar tamamlandıkça doldurulacak.)_
+## Notebook'un aşamaları
+| Aşama | İçerik |
+|---|---|
+| 0 | Kurulum, sabit tohum, veriyi okuma |
+| 1 | Veri tanıma: eksik, aykırı ve tutarsız değerler, olası sızıntı kaynakları |
+| 2 | Satır ve sütun temizliği, üç görevin tanımı |
+| 3 | Stratified eğitim/test bölmesi; yalnız eğitim verisinden öğrenen ön işleme (Pipeline) |
+| 4 | Sınıflandırma: baseline, lojistik regresyon, Random Forest, YSA (MLP); 5 katlı CV |
+| 5 | Regresyon: baseline, Ridge, Gradient Boosting, YSA (MLP); log hedef dönüşümü |
+| 6 | Kümeleme: ölçekleme, dirsek yöntemi ve silhouette, K-Means, küme profilleri |
+| 7 | Sızıntı deneyleri ve yeniden üretilebilirlik denetimi |
+
+## Sonuçlar (test kümesi)
+| Görev | En iyi model (CV ile seçildi) | Test sonucu | Baseline |
+|---|---|---|---|
+| Sınıflandırma | Random Forest | macro F1 = 0.786 | 0.216 |
+| Regresyon | Gradient Boosting | R² = 0.702, RMSE = 479 $ | R² ≈ 0, RMSE = 878 $ |
+| Kümeleme | K-Means (k = 6) | silhouette = 0.28 | — |
+
+Tabloların tamamı `results/` klasöründe. Farklı kütüphane sürümlerinde sayılar çok küçük farklarla değişebilir.

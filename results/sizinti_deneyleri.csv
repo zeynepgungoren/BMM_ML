@@ -1,0 +1,7 @@
+deney,durum,CV skoru
+A – regresyon,normal,"R² = 0.609, MAE = 261 $, MAPE = %16.6"
+A – regresyon,+ price_display,"R² = 0.803, MAE = 33 $, MAPE = %0.7"
+B – sınıflandırma,normal,macro F1 = 0.738
+B – sınıflandırma,+ title (TF-IDF),macro F1 = 0.910
+C – CV tasarımı,shuffle=True,"macro F1 = 0.735 (katlar: [0.74, 0.74, 0.73, 0.74, 0.73])"
+C – CV tasarımı,shuffle=False,"macro F1 = 0.617 (katlar: [0.25, 0.54, 0.83, 0.93, 0.54])"

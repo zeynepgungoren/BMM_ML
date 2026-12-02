@@ -1,6 +1,6 @@
 # BMM4111 Makine Öğrenmesi – Dönem Ödevi
 
-**Öğrenci:** AD SOYAD · **Numara:** ÖĞRENCİ NO · Balıkesir Üniversitesi, Bilgisayar Mühendisliği
+**Öğrenci:** Zeynep Güngören · **Numara:** 202313709046 · Balıkesir Üniversitesi, Bilgisayar Mühendisliği
 
 Bu repoda, tek bir veri kümesi üzerinde üç ayrı makine öğrenmesi görevini yapan kod yer alıyor:
 
@@ -18,11 +18,6 @@ Bu repoda, tek bir veri kümesi üzerinde üç ayrı makine öğrenmesi görevin
 - **Lisans:** CC BY 4.0
 - **Dosya:** `data/apartments_for_rent_classified_10K.csv` (10.000 satır, 22 sütun)
 
-## Nasıl çalıştırılır?
-
-### Google Colab (önerilen)
-1. `BMM4111_ML_Odev.ipynb` dosyasını Colab'da aç: *File → Open notebook → GitHub* sekmesine `zeynepgungoren/BMM_ML` adresini yapıştır.
-2. Menüden *Runtime → Run all* seç.
 
 Veri, notebook'taki `GITHUB_RAW_URL` adresinden otomatik olarak okunur. Bu adres boşsa notebook dosya yükleme penceresi açar.
 

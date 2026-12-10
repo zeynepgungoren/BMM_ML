@@ -1,5 +1,6 @@
 # BMM4111 Makine Öğrenmesi – Dönem Ödevi
- · Balıkesir Üniversitesi
+
+**Öğrenci:** AD SOYAD · **Numara:** ÖĞRENCİ NO · Balıkesir Üniversitesi, Bilgisayar Mühendisliği
 
 Bu repoda, tek bir veri kümesi üzerinde üç ayrı makine öğrenmesi görevini yapan kod yer alıyor:
 
@@ -17,6 +18,11 @@ Bu repoda, tek bir veri kümesi üzerinde üç ayrı makine öğrenmesi görevin
 - **Lisans:** CC BY 4.0
 - **Dosya:** `data/apartments_for_rent_classified_10K.csv` (10.000 satır, 22 sütun)
 
+## Nasıl çalıştırılır?
+
+### Google Colab (önerilen)
+1. `BMM4111_ML_Odev.ipynb` dosyasını Colab'da aç: *File → Open notebook → GitHub* sekmesine `zeynepgungoren/BMM_ML` adresini yapıştır.
+2. Menüden *Runtime → Run all* seç.
 
 Veri, notebook'taki `GITHUB_RAW_URL` adresinden otomatik olarak okunur. Bu adres boşsa notebook dosya yükleme penceresi açar.
 
@@ -55,7 +61,7 @@ Notebook'un baştan sona çalışması Colab'da birkaç dakika sürer.
 | 1 | Veri tanıma: eksik, aykırı ve tutarsız değerler, olası sızıntı kaynakları |
 | 2 | Satır ve sütun temizliği, üç görevin tanımı |
 | 3 | Stratified eğitim/test bölmesi; yalnız eğitim verisinden öğrenen ön işleme (Pipeline) |
-| 4 | Sınıflandırma: baseline, lojistik regresyon, Random Forest, YSA (MLP); 5 katlı CV |
+| 4 | Sınıflandırma: baseline, lojistik regresyon, KNN, Random Forest, YSA (MLP); 5 katlı CV, karmaşıklık matrisi, ROC-AUC |
 | 5 | Regresyon: baseline, Ridge, Gradient Boosting, YSA (MLP); log hedef dönüşümü |
 | 6 | Kümeleme: ölçekleme, dirsek yöntemi ve silhouette, K-Means, küme profilleri |
 | 7 | Sızıntı deneyleri ve yeniden üretilebilirlik denetimi |
@@ -63,7 +69,7 @@ Notebook'un baştan sona çalışması Colab'da birkaç dakika sürer.
 ## Sonuçlar (test kümesi)
 | Görev | En iyi model (CV ile seçildi) | Test sonucu | Baseline |
 |---|---|---|---|
-| Sınıflandırma | Random Forest | macro F1 = 0.786 | 0.216 |
+| Sınıflandırma | Random Forest | macro F1 = 0.786, ROC-AUC = 0.921 | 0.216 |
 | Regresyon | Gradient Boosting | R² = 0.702, RMSE = 479 $ | R² ≈ 0, RMSE = 878 $ |
 | Kümeleme | K-Means (k = 6) | silhouette = 0.28 | — |
 

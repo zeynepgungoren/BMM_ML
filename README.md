@@ -1,6 +1,5 @@
 # BMM4111 Makine Öğrenmesi – Dönem Ödevi
-
-**Öğrenci:** Zeynep Güngören · **Numara:** 202313709046 · Balıkesir Üniversitesi, Bilgisayar Mühendisliği
+ · Balıkesir Üniversitesi
 
 Bu repoda, tek bir veri kümesi üzerinde üç ayrı makine öğrenmesi görevini yapan kod yer alıyor:
 

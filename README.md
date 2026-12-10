@@ -1,6 +1,8 @@
 # BMM4111 Makine Öğrenmesi – Dönem Ödevi
 
-**Öğrenci:** AD SOYAD · **Numara:** ÖĞRENCİ NO · Balıkesir Üniversitesi, Bilgisayar Mühendisliği
+ · Balıkesir Üniversitesi
+ Colab Bağlantısı:
+ [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/zeynepgungoren/BMM_ML/blob/main/BMM4111_ML_Odev.ipynb)
 
 Bu repoda, tek bir veri kümesi üzerinde üç ayrı makine öğrenmesi görevini yapan kod yer alıyor:
 

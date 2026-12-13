@@ -1,6 +1,6 @@
 # BMM4111 Makine Öğrenmesi – Bir Veri Kümesi, Üç Problem: Sınıflandırma, Regresyon ve Kümeleme
 
-**Zeynep Güngören · ÖĞRENCİ NO · Balıkesir Üniversitesi, Bilgisayar Mühendisliği**
+**Zeynep Güngören · Balıkesir Üniversitesi, Bilgisayar Mühendisliği**
 
 **Colab bağlantısı:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/zeynepgungoren/BMM_ML/blob/main/BMM4111_ML_Odev.ipynb)
 
